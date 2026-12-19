@@ -63,4 +63,4 @@ All sizes are parameters at the top of `build_body.py` (millimetres).
 
 ## License
 
-No license chosen yet. Add one before accepting contributions.
+MIT, see [LICENSE](LICENSE).
