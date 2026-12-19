@@ -17,8 +17,9 @@ Raspberry Pi Zero 2 W is the brain, an ESP32 handles real-time hardware and safe
 | Body, hand-designed 3D part | Designed by the owner, reported to fit (see `cad/user`) |
 | Concept body generated from the sketch | First draft (see `cad/concept`) |
 | Accelerometer safety module (MMA7361L) | Written, NOT yet tested (see `firmware/esp32/accel_safety`) |
-| Motors, TB6612FNG driver, tracks | Not built or tested yet |
-| Ultrasonic, cliff, bumper, touch sensors | Not integrated yet |
+| Motors mounted; TB6612FNG driver | Bench sketch and drive safety logic written, unit-tested and simulated on a PC; not yet run on hardware (see `firmware/esp32/tr_blu3_drive_bench`) |
+| Bumpers and IR cliff sensors | In the bench sketch, not yet run on hardware |
+| Ultrasonic and touch sensors | Not integrated; ESP32 pin budget is full (see `docs/pin-map.md`) |
 | Battery pack (2S3P 18650) | Not assembled, cells must be tested first |
 | Local AI "director" over a restricted protocol | Idea and draft design only |
 
@@ -28,13 +29,14 @@ Raspberry Pi Zero 2 W is the brain, an ESP32 handles real-time hardware and safe
 docs/       handoff document, dimensions, next steps, AI director protocol draft
 cad/user/   the owner's own base part (STL)
 cad/concept/ generated concept body: script, STL parts, preview image
-firmware/   ESP32 code (accelerometer safety module, work in progress)
+firmware/   ESP32 code: drive bench (driver, bumpers, IR cliff), accelerometer module (work in progress)
 ```
 
 ## Documents
 
 - [docs/handoff.md](docs/handoff.md) full technical handoff (hardware, wiring, software, rules)
 - [docs/dimensions.md](docs/dimensions.md) measured and assumed sizes of the 3D models
+- [docs/pin-map.md](docs/pin-map.md) ESP32 pin assignments and the pin budget problem
 - [docs/next-steps.md](docs/next-steps.md) architecture review and the next engineering tasks
 - [docs/ai-director-protocol.md](docs/ai-director-protocol.md) draft of how a local AI may suggest actions safely
 
